@@ -15,6 +15,6 @@
     "metadata": "ipfs://CID",
     "deposit": "20000000000000000000000akii",
     "title": "Upgrade Kiichain Testnet Oro to v8.0.6",
-    "summary": "Upgrade Kiichain Testnet Oro from v8.0.5 to v8.0.6 at block height 38,497,756 (around Wednesday 2026-12-23 16:00 UTC). Height is estimated from the testnet average block time over the 50,000 blocks ending 2026-12-21 20:05 UTC.\n\nThis upgrade is state-breaking, so all validators must switch binaries at the upgrade height. Stage the v8.0.6 binary in cosmovisor under the upgrade plan name v8.0.6 before the upgrade height.\n\nRelease notes: https://github.com/KiiChain/kiichain/releases/tag/v8.0.6",
+    "summary": "Coordinated upgrade of Kiichain Testnet Oro to v8.0.6.\n\nThe upgrade is scheduled for Wednesday 2026-12-23 around 16:00:00 UTC (block height 38,497,756). Height is estimated from the Oro average block time over the 50,000 blocks ending 2026-12-21 20:05 UTC.\n\nThis release is being created in a disclosed manner due to security fixes from Cosmos EVM private patches, and binaries are available for download on GitHub. It is state-breaking, so all validators must switch binaries at the upgrade height.\n\nValidators should download the v8.0.6 binary, verify the checksum, and stage it in cosmovisor under the upgrade plan name v8.0.6 before the upgrade height.\n\nThis plan name matches the v8.0.6 upgrade handler, which runs module migrations.\n\nChangelog, binaries and release details:\n https://github.com/KiiChain/kiichain/releases/tag/v8.0.6",
     "expedited": false
 }
