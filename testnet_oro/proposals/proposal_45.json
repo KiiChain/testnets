@@ -1,0 +1,20 @@
+{
+    "messages": [
+        {
+            "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+            "authority": "kii10d07y265gmmuvt4z0w9aw880jnsr700jrff0qv",
+            "plan": {
+                "name": "v8.0.6",
+                "time": "0001-01-01T00:00:00Z",
+                "height": "38497756",
+                "info": "",
+                "upgraded_client_state": null
+            }
+        }
+    ],
+    "metadata": "ipfs://CID",
+    "deposit": "20000000000000000000000akii",
+    "title": "Upgrade Kiichain Testnet Oro to v8.0.6",
+    "summary": "Upgrade Kiichain Testnet Oro from v8.0.5 to v8.0.6 at block height 38,497,756 (around Wednesday 2026-12-23 16:00 UTC). Height is estimated from the testnet average block time over the 50,000 blocks ending 2026-12-21 20:05 UTC.\n\nThis upgrade is state-breaking, so all validators must switch binaries at the upgrade height. Stage the v8.0.6 binary in cosmovisor under the upgrade plan name v8.0.6 before the upgrade height.\n\nRelease notes: https://github.com/KiiChain/kiichain/releases/tag/v8.0.6",
+    "expedited": false
+}
